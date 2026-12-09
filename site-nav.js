@@ -7,5 +7,6 @@
   document.addEventListener('click', function (e) { if (!m.contains(e.target)) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   m.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
-  window.addEventListener('resize', function () { set(false); });
+  var w = window.innerWidth;
+  window.addEventListener('resize', function () { if (window.innerWidth !== w) { w = window.innerWidth; set(false); } });
 })();
