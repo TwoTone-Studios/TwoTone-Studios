@@ -22,3 +22,9 @@
 .mega a{font-size:18px;font-weight:600;padding:12px 0;border-bottom:1px solid #eee}
 }
 @media(max-width:430px){.nav{gap:10px}.nav .r{gap:8px}.nav .mn{width:40px;height:40px}.nav .btn{padding:11px 14px;font-size:12px;letter-spacing:.01em}}
+
+/* The pink offer bar stays on screen with the menu. The menu sits just under it (the height is set by site-nav.js). */
+.top{position:sticky;top:0;z-index:30}
+.nav{top:var(--tbh,67px)}
+.top small{text-transform:none;letter-spacing:.03em;font-size:12px;font-weight:600;margin-top:5px;opacity:.9}
+@media(max-width:700px){.nav{top:var(--tbh,78px)}}

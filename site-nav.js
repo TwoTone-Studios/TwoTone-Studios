@@ -10,3 +10,10 @@
   var w = window.innerWidth;
   window.addEventListener('resize', function () { if (window.innerWidth !== w) { w = window.innerWidth; set(false); } });
 })();
+
+/* Keep the menu directly under the sticky offer bar, whatever height the bar is on this screen. */
+(function () {
+  function fit() { var t = document.querySelector('.top'); if (t) document.documentElement.style.setProperty('--tbh', t.offsetHeight + 'px'); }
+  fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
