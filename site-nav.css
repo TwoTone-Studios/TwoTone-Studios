@@ -1,0 +1,21 @@
+/* Second header row: Shop by garment, with a drop down, and the main buttons on the right. One file for every page. */
+.cats{background:#fff;border-bottom:1px solid #e7e4da;position:relative;z-index:15}
+.cats .ci2{display:flex;align-items:center;gap:28px;padding:0 var(--px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cats .ci2::-webkit-scrollbar{display:none}
+.cats a,.cats .sb2{font:600 14px Inter,system-ui,sans-serif;color:#0b0b0b;white-space:nowrap;padding:15px 0;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;cursor:pointer;transition:border-color .15s}
+.cats a:hover,.cats a:focus-visible,.cats .sb2:hover,.cats .sb2:focus-visible,.cats .sb2[aria-expanded=true]{border-bottom-color:var(--pk,#ff2e7e);outline:0}
+.cats .sb2{display:inline-flex;align-items:center;gap:7px;font-weight:700}
+.cats .sb2 svg{width:11px;height:11px;transition:transform .2s}.cats .sb2[aria-expanded=true] svg{transform:rotate(180deg)}
+.cats .pl{margin-left:auto;display:flex;gap:10px;align-items:center;padding:9px 0}
+.cats .pl a{padding:11px 20px;border:1.5px solid #0b0b0b;border-radius:99px;font-size:13px;margin:0}
+.cats .pl a.q:hover{background:#0b0b0b;color:#fff}
+.cats .pl a.d{background:var(--pk,#ff2e7e);border-color:var(--pk,#ff2e7e);color:#fff;font-weight:800;letter-spacing:.02em}
+.cats .pl a.d:hover{filter:brightness(.92)}
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #e7e4da;box-shadow:0 18px 30px -22px rgba(0,0,0,.25);padding:30px var(--px) 36px;display:none}
+.mega.on{display:block}
+.mega .mg{display:grid;grid-template-columns:repeat(3,minmax(160px,240px));gap:48px}
+.mega h4{font:700 11px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#85847d;margin:0 0 14px}
+.mega a{display:block;font:500 15px Inter,system-ui,sans-serif;color:#0b0b0b;padding:7px 0}
+.mega a:hover{color:var(--pk,#ff2e7e)}
+.nav .r .btn{display:none}
+@media(max-width:900px){.nav .r .btn{display:inline-flex}.cats .sb2,.cats .pl,.mega{display:none!important}.cats .ci2{gap:22px}.cats a{padding:13px 0}}
