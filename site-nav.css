@@ -52,3 +52,9 @@ header.nav .mn{color:#0b0b0b;border-color:#d9d9d5}
  .mega .mg{grid-template-columns:1fr;gap:6px}
  .mega a{font-size:18px;font-weight:500;color:#0b0b0b;border-bottom:1px solid #eee}
 }
+@media(max-width:700px){
+ .top{padding:8px 12px;gap:3px 8px;font-size:12px}
+ .top b{font-size:12px}
+ .top em{font-size:11px;padding:4px 8px}
+ .top small{font-size:10.5px;line-height:1.3}
+}
