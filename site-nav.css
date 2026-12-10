@@ -28,3 +28,43 @@
 .nav{top:var(--tbh,67px)}
 .top small{text-transform:none;letter-spacing:.03em;font-size:12px;font-weight:600;margin-top:5px;opacity:.9}
 @media(max-width:700px){.nav{top:var(--tbh,78px)}}
+
+/* ===== Premium header: black bar with white logo (clearly separate from the light banner), light type, plenty of space. Last word on the header. ===== */
+.top{background:#f5f5f3;color:#0b0b0b;text-transform:none;letter-spacing:0;font:500 14px/1.3 Inter,system-ui,sans-serif;padding:11px 20px 9px;gap:2px 8px}
+.top b{font-weight:700;font-size:14px;letter-spacing:0}
+.top span{font-weight:500;letter-spacing:0}
+.top em{background:none;color:#0b0b0b;font:800 14px/1.3 Inter,system-ui,sans-serif;letter-spacing:.02em;padding:0;margin:0 2px;border-radius:0}
+.top small{font:400 10.5px/1.35 Inter,system-ui,sans-serif;letter-spacing:0;opacity:.6;margin:2px 0 0;max-width:100%}
+header.nav{background:#0b0b0b;color:#fff;border-bottom:0;padding:16px var(--px);gap:28px}
+header.nav .sb2{color:#fff;font:500 15px/1 Inter,system-ui,sans-serif;letter-spacing:-.005em;padding:12px 4px;border-bottom:2px solid transparent}
+header.nav .sb2:hover,header.nav .sb2:focus-visible,header.nav .sb2[aria-expanded=true]{border-bottom-color:#fff}
+header.nav .btn{background:#fff;border-color:#fff;color:#0b0b0b;border-radius:999px;font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:13px 24px}
+header.nav .btn:hover{background:#ececea;border-color:#ececea}
+header.nav .mn{color:#fff;border-color:#4a4a47}
+.mega{box-shadow:0 24px 40px -30px rgba(0,0,0,.25);border-bottom:1px solid #ececea;padding:36px var(--px) 44px}
+.mega .mg{justify-content:start;grid-template-columns:repeat(3,minmax(180px,260px));gap:72px}
+.mega h4{font:600 14px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.005em;text-transform:none;color:#0b0b0b;margin:0 0 16px}
+.mega a{font:400 15px/1.3 Inter,system-ui,sans-serif;color:#6f6f6b;padding:6px 0;transition:color .15s}
+.mega a:hover{color:#0b0b0b}
+@media(max-width:900px){
+ header.nav{padding:12px var(--px);gap:12px}
+ .top{padding:9px 16px 8px}
+ /* phone menu: small quiet headings, clear groups, light even rows */
+ .mega{padding:6px var(--px) 28px}
+ .mega .mg{grid-template-columns:1fr;gap:0}
+ .mega h4{font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8a8a85;margin:26px 0 6px}
+ .mega .mg>div:first-child h4{margin-top:14px}
+ .mega a{font:400 16px/1.2 Inter,system-ui,sans-serif;color:#0b0b0b;padding:13px 0;border-bottom:1px solid #efefed}
+ .mega .mg>div:last-child a:last-child{border-bottom:0}
+}
+@media(max-width:700px){
+ .top{font-size:13px}.top b,.top em{font-size:13px}
+ .top small{font-size:10px;padding:0 4px}
+}
+
+/* ===== Buttons: calm, slightly softened corners (Apple, Nike, Gymshark), same on every page ===== */
+.btn.btn.btn,.gsb-b.gsb-b,.cp.cp,.sv.sv,.rb.rb,.cc.all em,.mapfb em,.nav .mn.mn,.tx.tx,.qb input,.qb select,.qb textarea,.nlf{border-radius:8px}
+.ar.ar{border-radius:10px}
+
+/* Who we make for cards use real photos: show them in full colour, centred */
+.mc2 .im img[src$=".webp"]{mix-blend-mode:normal;object-position:center}
