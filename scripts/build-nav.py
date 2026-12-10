@@ -8,7 +8,7 @@ LOGO = ('<a href="./"><svg class="lg" viewBox="0 0 142 40" height="26" role="img
 def g(t, c): return f'<a href="{B}{c}" data-gs-open="{c}">{t}</a>'
 def pg(t, h): return f'<a href="{h}">{t}</a>'
 mega = ('<div class="mega" id="mega" role="region" aria-label="Shop by garment"><div class="mg">'
-        '<div><h4>Clothing</h4>' + g('T-shirts', 'tees') + g('Hoodies', 'hoodies') + g('Sweatshirts', 'sweatshirts') + g('Workwear and polos', 'workwear') + '</div>'
+        '<div><h4>Clothing</h4>' + g('T-shirts', 'tees') + g('Hoodies', 'hoodies') + g('Sweatshirts', 'sweatshirts') + g('Workwear', 'workwear') + g('Polos', 'polos') + '</div>'
         '<div><h4>Headwear and bags</h4>' + g('Caps', 'caps') + g('Beanies', 'beanies') + g('Tote bags', 'totes') + '</div>'
         '<div><h4>Ways to print</h4>' + pg('DTF printing', 'dtf-printing') + pg('Embroidery', 'custom-embroidery') + pg('Bulk orders', 'bulk-t-shirt-printing') + pg('Cheap T-shirt printing', 'cheap-t-shirt-printing') + '</div>'
         '</div></div>')

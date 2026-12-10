@@ -61,3 +61,7 @@ header.nav .mn{color:#fff;border-color:#4a4a47}
  .top{font-size:13px}.top b,.top em{font-size:13px}
  .top small{font-size:10px;padding:0 4px}
 }
+
+/* ===== Buttons: calm, slightly softened corners (Apple, Nike, Gymshark), same on every page ===== */
+.btn.btn.btn,.gsb-b.gsb-b,.cp.cp,.sv.sv,.rb.rb,.cc.all em,.mapfb em,.nav .mn.mn,.tx.tx,.qb input,.qb select,.qb textarea,.nlf{border-radius:8px}
+.ar.ar{border-radius:10px}
