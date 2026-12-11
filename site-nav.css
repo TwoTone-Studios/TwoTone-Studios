@@ -68,3 +68,6 @@ header.nav .mn{color:#fff;border-color:#4a4a47}
 
 /* Who we make for cards use real photos: show them in full colour, centred */
 .mc2 .im img[src$=".webp"]{mix-blend-mode:normal;object-position:center}
+
+/* Logo the same size as in the design studio (about 9% larger than before). */
+header.nav .lg{height:28.4px;width:auto;top:1px}
